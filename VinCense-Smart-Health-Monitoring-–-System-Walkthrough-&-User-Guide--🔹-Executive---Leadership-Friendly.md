@@ -1,22 +1,22 @@
 # 📘 Vincense Vitals System – User Guide
 
-This page explains, in **simple and non-technical language**, what is happening in the demo videos and how health vitals move from the device to the portal. Everything is documented **on a single page** for easy reading and sharing.
+This page explains, in **simple and non-technical language**, what is happening and how health vitals move from the **Vincense Watch**, through the **Mobile device**, to the **Vincense Portal**. Everything is documented **on a single page** for easy reading and sharing.
 
 ---
 
 ## 🏠 Overview – How the System Works
 
-### What Do the Videos Show?
+This walkthrough demonstrates:
 
-The videos together demonstrate:
-
-* How a **Moto device measures vitals** from a user
-* How the data **flows through the system**
+* How the **Vincense Watch captures vitals** from a user
+* How the **Mobile device triggers and collects vitals**
+* How data **flows through the system**
 * How users finally **see vitals in the Vincense Portal**
+<img width="600" height="400" alt="vincense" src="https://github.com/user-attachments/assets/0849181d-2d59-41b7-a6da-1c9e756413fb" />
 
 Think of the system like this:
 
-> **Device measures → System processes → Portal displays**
+> **Watch measures → Mobile triggers & syncs → System processes → Portal displays**
 
 ---
 
@@ -31,51 +31,54 @@ No technical background is required to understand this guide.
 
 ---
 
-## 📟 Device Flow – What Happens on the Moto Device
+## ⌚📟 Device Flow – Vincense Watch & Mobile Device
 
-### What the Device Does
+### What the Devices Do
 
-The Moto device is responsible for **measuring health vitals directly from the user**.
+* **Vincense Watch** measures health vitals from the user
+* **Mobile Device** acts as the control and sync interface
 
 Vitals include:
 
 * Oxygen level (SpO₂)
 * Breathing rate (RR)
+* Pulse rate
 * Skin temperature
 
 ---
 
-### What You See in the Video
+### What You Learn
 
-1. The device is powered on
-2. Measurement starts automatically
-3. Vitals values appear on the device screen
-4. Values change initially
-5. Readings become stable after a short time
+1. Vincense Watch is powered on
+2. Watch is connected to the Mobile device via Bluetooth through Vincense App.
+3. User clicks **“Capture Vitals”** on the Mobile device
+4. Watch starts collecting vitals
+5. Values appear and change initially
+6. Readings become stable after a short time
 
 ---
 
 ### What This Means (Simple Explanation)
 
-* The device needs a short **warm-up period**
-* Early changes in numbers are **normal behavior**
-* Once readings stabilize, they can be trusted
+* The watch needs a short **warm-up period**
+* Initial changes in values are **expected behavior**
+* Stable readings indicate accurate vitals capture
 
 ---
 
 ### What Users Should Know
 
-* No manual action is required after starting
+* Vitals capture starts only after clicking **Capture Vitals** on Mobile Device.
 * First 1–2 minutes are warm-up time
-* The device continues measuring automatically
+* Once started, vitals are captured automatically
 
 ---
 
 ### Important Note
 
-The Moto device is the **source of truth**.
+The **Vincense Watch** is the **source of truth** for vitals.
 
-All data shown later in the portal originates from this device.
+All data shown later in the portal originates from the watch, triggered via the Mobile device.
 
 ---
 
@@ -83,13 +86,13 @@ All data shown later in the portal originates from this device.
 
 ### What the Portal Does
 
-The Vincense Portal **displays vitals data collected by the device** in a clear and readable format.
+The Vincense Portal **displays vitals data collected from the watch**, in a clear and readable dashboard.
 
 The portal does **not** measure vitals itself.
 
 ---
 
-### What You See in the Video
+### What You Learn
 
 1. User opens the portal dashboard
 2. Patient or device details are visible
@@ -101,7 +104,7 @@ The portal does **not** measure vitals itself.
 
 ### What This Means (Simple Explanation)
 
-* The portal only shows data it receives from the system
+* Portal only shows data it receives from the system
 * A small delay compared to the device is normal
 * No page refresh is required to see updates
 
@@ -110,7 +113,7 @@ The portal does **not** measure vitals itself.
 ### What Users Should Expect
 
 * Automatic updates on the screen
-* Slight delay between device and portal readings
+* Slight delay between watch and portal readings
 * Always seeing the most recent available value
 
 ---
@@ -122,23 +125,24 @@ The portal does **not** measure vitals itself.
 
 ---
 
-## 🔄 End-to-End Flow (Device to Portal)
+## 🔄 End-to-End Flow (Watch to Portal)
 
-1. Moto device measures vitals
-2. Data is sent to the system
+1. Vincense Watch measures vitals
+2. Mobile device triggers and syncs data
 3. System processes the data
 4. Vincense Portal displays the data
 
-> **Device = Measuring**
+> **Watch = Measuring**
+> **Mobile = Trigger & Sync**
 > **Portal = Showing**
 
 ---
 
 ## ✅ Key Takeaways for Non-Technical Readers
 
-* Initial fluctuations on the device are expected
+* Initial fluctuations after capture are expected
 * Small delays in the portal are normal
-* If the device is working correctly, portal data will follow
+* If the watch is connected and capturing, portal data will follow
 
 ---
 
@@ -293,13 +297,13 @@ Trends reveal patterns that single readings cannot.
 
 ### System Flow
 
-1. **VinCense Wearable** – Captures RR, SpO₂, Pulse, Skin Temperature
-2. **Mobile App** – Syncs data via Bluetooth
-3. **VinCense Cloud** – Stores data, analyzes trends, applies AI scoring
+1. **Vincense Watch** – Captures RR, SpO₂, Pulse, Skin Temperature
+2. **Mobile Device** – Initiates capture and sync
+3. **Vincense Cloud** – Stores data, analyzes trends, applies AI scoring
 4. **Clinician Portal** – Displays vitals, risks, screening results, and notes
 
 **In Simple Terms:**
-Device measures → System analyzes → Doctor reviews
+Watch measures → System analyzes → Doctor reviews
 
 ---
 
@@ -335,3 +339,5 @@ These ranges help interpret vitals quickly.
 ---
 
 This single-page guide can be used directly as a **GitHub Wiki Home page**, demo script, or onboarding document.
+
+
