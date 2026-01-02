@@ -13,6 +13,7 @@
 7. [Anonymous Identity (Step-3)](#anonymous-identity-step-3)
 8. [Anonymous Group Chatroom Screen](#anonymous-group-chatroom-screen)
 9. [Chatroom Rate Limiting Mechanism](#chatroom-rate-limiting-mechanism)
+10. [Typing Indicator](#typing-indicator)
 
 
 ---
@@ -666,3 +667,47 @@
 | Test Scenario / Case | Result | Linked Bugs | Comments |
 |---|---|---|---|
 | 3.1 Verify rate-limiting is enforced even if multiple tabs are opened. | PASS | | |
+
+---
+
+# Typing Indicator 
+
+---
+
+## 1. Typing Indicator Display
+
+| Test Scenario / Case | Result | Linked Bugs | Comments |
+|---|---|---|---|
+| 1.1 Verify typing indicator appears when a user starts typing. | PASS | | |
+| 1.2 Verify typing indicator disappears when the user stops typing for 2–3 seconds. | PASS | | |
+| 1.3 Verify typing indicator disappears immediately when the user sends a message. | PASS | | |
+| 1.4 Verify user cannot see their own typing indicator. | PASS | | |
+| 1.5 Verify typing indicator displays correct text (e.g., “User is typing…”). | PASS | | |
+
+## 2. Multiple Users Typing
+
+| Test Scenario / Case | Result | Linked Bugs | Comments |
+|---|---|---|---|
+| 2.1 Verify typing indicator updates when multiple users are typing. | NOT IN SCOPE | | |
+| 2.2 Verify combined message appears when more than 2 users type (e.g., “Multiple users are typing…”). | NOT IN SCOPE | | |
+| 2.3 Verify individual user names appear when one or two users are typing. | PASS | | |
+
+## 3. Real-Time Behavior (WebSockets)
+
+| Test Scenario / Case | Result | Linked Bugs | Comments |
+|---|---|---|---|
+| 3.1 Verify typing events are broadcast to all active chatroom users in real time. | PASS | | |
+
+## 4. Idle & Timer Handling
+
+| Test Scenario / Case | Result | Linked Bugs | Comments |
+|---|---|---|---|
+| 4.1 Verify typing indicator disappears after 2–3 seconds of inactivity. | PASS | | |
+| 4.2 Verify timer resets if the user starts typing again before timeout. | PASS | | |
+| 4.3 Verify indicator does not flicker when user types continuously. | PASS | | |
+
+## 5. Negative Scenarios
+
+| Test Scenario / Case | Result | Linked Bugs | Comments |
+|---|---|---|---|
+| 5.1 Verify typing indicator does not appear due to accidental keypress (e.g., Shift only). | PASS | | |
