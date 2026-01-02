@@ -338,6 +338,5 @@ These ranges help interpret vitals quickly.
 
 ---
 
-This single-page guide can be used directly as a **GitHub Wiki Home page**, demo script, or onboarding document.
 
 
