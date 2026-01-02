@@ -1,3 +1,23 @@
+# Communitiful App Test Scenarios Wiki
+
+---
+
+## Table of Contents
+
+1. [Landing Screen Scenarios](#landing-screen-scenarios)
+2. ["What is this?" Information Screen](#what-is-this-information-screen)
+3. [Privacy & Terms Screen](#privacy--terms-screen)
+4. [Hospital Mode — Companion Registration](#hospital-mode-—-companion-registration)
+5. [Companion Login & Location](#companion-login--location)
+6. [Important Information Screen](#important-information-screen)
+7. [Anonymous Identity (Step-3)](#anonymous-identity-step-3)
+8. [Anonymous Group Chatroom Screen](#anonymous-group-chatroom-screen)
+9. [Chatroom Rate Limiting Mechanism](#chatroom-rate-limiting-mechanism)
+10. [AI Agent Auto-Reply](#ai-agent-auto-reply)
+
+---
+
+
 # Landing Screen Scenarios
 
 ---
@@ -461,7 +481,7 @@
 
 --- 
  
-# Anonymous Identity (Step-3) Test Case Report
+# Anonymous Identity (Step-3) Screen
 
 ---
 
