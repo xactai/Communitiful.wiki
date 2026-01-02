@@ -13,7 +13,7 @@
 7. [Anonymous Identity (Step-3)](#anonymous-identity-step-3)
 8. [Anonymous Group Chatroom Screen](#anonymous-group-chatroom-screen)
 9. [Chatroom Rate Limiting Mechanism](#chatroom-rate-limiting-mechanism)
-10. [AI Agent Auto-Reply](#ai-agent-auto-reply)
+
 
 ---
 
@@ -666,50 +666,3 @@
 | Test Scenario / Case | Result | Linked Bugs | Comments |
 |---|---|---|---|
 | 3.1 Verify rate-limiting is enforced even if multiple tabs are opened. | PASS | | |
-
----
-
-# AI Agent Auto-Reply 
-
----
-
-## 1. Basic Auto-Reply Functionality
-
-| Test Scenario / Case | Result | Linked Bugs | Comments |
-|---|---|---|---|
-| 1.1 Verify AI agent sends automatic reply after 15 minutes of no human response. | PASS | | |
-| 1.2 Verify AI agent does not send a reply if user responds before 15 minutes. | PASS | | |
-| 1.3 Verify AI auto-reply content is correct and follows expected format. | PASS | | |
-| 1.4 Verify AI sends reply only once per 15-minute inactivity period. | PASS | | |
-
-## 2. Timer & Inactivity Handling
-
-| Test Scenario / Case | Result | Linked Bugs | Comments |
-|---|---|---|---|
-| 2.1 Verify 15-minute inactivity timer starts after last human message. | PASS | | |
-| 2.2 Verify timer resets if user sends a message before 15 minutes. | PASS | | |
-| 2.3 Verify timer behaves correctly if multiple messages are sent in a row. | PASS | | |
-
-## 3. UI / UX Validation
-
-| Test Scenario / Case | Result | Linked Bugs | Comments |
-|---|---|---|---|
-| 3.1 Verify AI message is clearly distinguishable from human messages. | PASS | | |
-| 3.2 Verify notification (if any) appears for AI message. | PASS | | |
-| 3.3 Verify user can continue typing without interruption when AI reply appears. | PASS | | |
-
-## 4. Edge Cases
-
-| Test Scenario / Case | Result | Linked Bugs | Comments |
-|---|---|---|---|
-| 4.1 Verify AI reply triggers correctly after user leaves chat idle for exactly 15 minutes. | PASS | | |
-| 4.2 Verify behavior if multiple users in same room are inactive simultaneously. | PASS | | |
-| 4.3 Verify AI does not reply if human resumes conversation just before 15 minutes. | PASS | | |
-
-## 5. Negative Test Cases
-
-| Test Scenario / Case | Result | Linked Bugs | Comments |
-|---|---|---|---|
-| 5.1 Verify AI reply is not triggered if the last message is from another AI. | PASS | | |
-
-
